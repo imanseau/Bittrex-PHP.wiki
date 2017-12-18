@@ -7,7 +7,7 @@ Bittrex divides their API into three sections (as does Bittrex-PHP), Public: Pub
 Download and save `bittrex.php` into your project folder and use `include('api/bittrex.php');` on your pages that will use Bittrex-PHP. Be sure to change the location of `bittrex.php` to the location you chose in your project.
 
 ## Public API Functions
-[getmarkets](https://github.com/imanseau/Bittrex-PHP/wiki/Public-Api#getmarkets): Used to get the open and available trading markets at Bittrex along with other metadata.
-[getcurrencies](https://github.com/imanseau/Bittrex-PHP/wiki/Public-Api#getcurrencies): Used to get all supported currencies at Bittrex along with other meta data.
+* [getmarkets](https://github.com/imanseau/Bittrex-PHP/wiki/Public-Api#getmarkets): Used to get the open and available trading markets at Bittrex along with other metadata.
+* [getcurrencies](https://github.com/imanseau/Bittrex-PHP/wiki/Public-Api#getcurrencies): Used to get all supported currencies at Bittrex along with other metadata.
 
 
