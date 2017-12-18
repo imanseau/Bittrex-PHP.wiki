@@ -9,7 +9,7 @@ None
 $obj = new Bittrex();
 $results = $obj->getmarkets();
 ```
-The above snipet will call the getmarkets function and put the returned data as an array into `$results`. View the response example below to see the returned data sets. 
+The above snippet will call the getmarkets function and put the returned data as an array into `$results`. View the response example below to see the returned data sets. 
 
 ### Response Example
 ```
@@ -40,7 +40,7 @@ Response
 }
 ```
 ### Using The Data
-The following snipits are in reference to the example results:
+The following snippets are in reference to the example results:
 
 `$results[sucess]` would return `true`
 
