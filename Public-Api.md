@@ -1,11 +1,12 @@
-/public/getmarkets
+# getmarkets
 Used to get the open and available trading markets at Bittrex along with other meta data.
 
-Parameters
+### Parameters
 None
 
-Request:
+### Get Request:
 https://bittrex.com/api/v1.1/public/getmarkets    
+```
 Response
 {
 	"success" : true,
@@ -31,3 +32,4 @@ Response
 		}
     ]
 }
+```
