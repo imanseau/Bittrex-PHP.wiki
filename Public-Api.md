@@ -1,13 +1,17 @@
 # getmarkets
-Used to get the open and available trading markets at Bittrex along with other meta data.
+Used to get the open and available trading markets at Bittrex along with other metadata.
 
 ### Parameters
 None
 
-### Get Request:
+### PHP Snipet
 ```
-https://bittrex.com/api/v1.1/public/getmarkets
+$obj = new Bittrex();
+$results = $obj->getmarkets();
 ```
+The above snipet will call the getmarkets function and put the returned data as an array into `$results`. View the response example below to see the returned data sets. 
+
+### Response Example
 ```
 Response
 {
@@ -35,3 +39,9 @@ Response
     ]
 }
 ```
+### Using The Data
+The following snipits are in reference to the example results:
+
+`$results[sucess]` would return `true`
+
+`$results[result][0][MinTradeSize]` would return `0.01000000`
