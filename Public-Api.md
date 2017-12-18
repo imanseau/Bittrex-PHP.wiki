@@ -5,7 +5,9 @@ Used to get the open and available trading markets at Bittrex along with other m
 None
 
 ### Get Request:
-`https://bittrex.com/api/v1.1/public/getmarkets`
+```
+https://bittrex.com/api/v1.1/public/getmarkets
+```
 ```
 Response
 {
